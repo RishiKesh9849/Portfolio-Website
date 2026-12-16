@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" fill="none" stroke="#e9753d">
+<defs><path id="ridge" d="M-30 36C67 -18 124 36 141 108S126 217 237 230 382 280 363 403"/></defs>
+<use href="#ridge" transform="translate(-140 90) rotate(-17 145 170)" opacity=".94" stroke-width="1.6"/>
+<use href="#ridge" transform="translate(-126 81) rotate(-15.299999999999999 145 170)" opacity=".38" stroke-width="1"/>
+<use href="#ridge" transform="translate(-112 72) rotate(-13.6 145 170)" opacity=".38" stroke-width="1"/>
+<use href="#ridge" transform="translate(-98 63) rotate(-11.9 145 170)" opacity=".38" stroke-width="1"/>
+<use href="#ridge" transform="translate(-84 54) rotate(-10.2 145 170)" opacity=".38" stroke-width="1"/>
+<use href="#ridge" transform="translate(-70 45) rotate(-8.5 145 170)" opacity=".94" stroke-width="1.6"/>
+<use href="#ridge" transform="translate(-56 36) rotate(-6.8 145 170)" opacity=".38" stroke-width="1"/>
+<use href="#ridge" transform="translate(-42 27) rotate(-5.1 145 170)" opacity=".38" stroke-width="1"/>
+<use href="#ridge" transform="translate(-28 18) rotate(-3.4 145 170)" opacity=".38" stroke-width="1"/>
+<use href="#ridge" transform="translate(-14 9) rotate(-1.7 145 170)" opacity=".38" stroke-width="1"/>
+<use href="#ridge" transform="translate(0 0) rotate(0 145 170)" opacity=".94" stroke-width="1.6"/>
+<use href="#ridge" transform="translate(14 -9) rotate(1.7 145 170)" opacity=".38" stroke-width="1"/>
+<use href="#ridge" transform="translate(28 -18) rotate(3.4 145 170)" opacity=".38" stroke-width="1"/>
+<use href="#ridge" transform="translate(42 -27) rotate(5.1 145 170)" opacity=".38" stroke-width="1"/>
+<use href="#ridge" transform="translate(56 -36) rotate(6.8 145 170)" opacity=".38" stroke-width="1"/>
+<use href="#ridge" transform="translate(70 -45) rotate(8.5 145 170)" opacity=".94" stroke-width="1.6"/>
+<use href="#ridge" transform="translate(84 -54) rotate(10.2 145 170)" opacity=".38" stroke-width="1"/>
+<use href="#ridge" transform="translate(98 -63) rotate(11.9 145 170)" opacity=".38" stroke-width="1"/>
+<use href="#ridge" transform="translate(112 -72) rotate(13.6 145 170)" opacity=".38" stroke-width="1"/>
+<use href="#ridge" transform="translate(126 -81) rotate(15.299999999999999 145 170)" opacity=".38" stroke-width="1"/>
+<use href="#ridge" transform="translate(140 -90) rotate(17 145 170)" opacity=".94" stroke-width="1.6"/>
+<use href="#ridge" transform="translate(154 -99) rotate(18.7 145 170)" opacity=".38" stroke-width="1"/>
+<use href="#ridge" transform="translate(168 -108) rotate(20.4 145 170)" opacity=".38" stroke-width="1"/>
+<use href="#ridge" transform="translate(182 -117) rotate(22.099999999999998 145 170)" opacity=".38" stroke-width="1"/>
+<use href="#ridge" transform="translate(196 -126) rotate(23.8 145 170)" opacity=".38" stroke-width="1"/>
+</svg>
