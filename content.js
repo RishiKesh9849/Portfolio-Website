@@ -19,7 +19,7 @@ const profile = {
     "AI behaviour",
   ],
   resume:
-    "https://drive.google.com/file/d/173I5qIM0gRIeHgCd97TI4xcMjKap-S_S/view?usp=sharing",
+    "https://drive.google.com/file/d/1oqmE_8Ne5d_y6SOeUKRMws-pa7iIl6EF/view?usp=sharing",
   email: "rishipathem123@gmail.com",
   socials: {
     GitHub: "https://github.com/RishiKesh9849",
