@@ -32,12 +32,24 @@ const profile = {
 // The media name matches the .jpg and .mp4 files in Assets.
 const projects = [
   {
+    title: "Owl Odyssey",
+    media: "OwlOdyssey",
+    categories: ["Design", "Development"],
+    type: "2D Android platformer",
+    contribution:
+      "I contributed to both design and development on this 2D platformer, where players guide an owl through 50 forest levels.",
+    links: {
+      "View on Google Play":
+        "https://play.google.com/store/apps/details?id=com.CreativeCanvas.GhostofPast&pcampaignid=web_share",
+    },
+  },
+  {
     title: "Chaos Reborn",
     media: "ChaosReborn",
     categories: ["Design"],
     type: "Movement shooter",
     contribution:
-      "I worked on game design and level layouts for a fast-paced movement shooter.",
+      "I worked on game and level design for a fast-paced movement shooter.",
     links: {
       "Play demo": "https://rishikesh-1.itch.io/chaos-reborn",
       "Design documents":
@@ -71,7 +83,7 @@ const projects = [
     categories: ["Development"],
     type: "Procedural generation",
     contribution:
-      "I built this one-day prototype using procedural generation to create the game world.",
+      "I built this one-day prototype using procedural generation plugin to create the game world.",
     links: { "View code": "https://github.com/RishiKesh9849/Eagle_Sight" },
   },
   {
